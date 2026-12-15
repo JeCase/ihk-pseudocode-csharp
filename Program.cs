@@ -4,6 +4,6 @@ class Program
 {
     static void Main()
     {
-        A6.Run();
+        A7.Run();
     }
 }
